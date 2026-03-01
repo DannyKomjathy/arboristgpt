@@ -1,0 +1,4 @@
+# For the Arborist GPT web app and training.
+# From minGPT repo root: pip install -e . && pip install -r projects/arborist_gpt/requirements-app.txt
+torch>=1.13
+streamlit>=1.20
